@@ -13,7 +13,7 @@ const GoLogin = require('../gologin');
     });
 
     const page = await browser.newPage();
-    await page.goto('https://www.amazon.com/-/dp/B07GRM747Y');   
+    await page.goto('https://www.amazon.com/-/dp/B0771V1JZX');   
     const content = await page.content();
     const matchData = content.match(/'initial': (.*)}/);
     if(matchData == null || matchData.length==0){
