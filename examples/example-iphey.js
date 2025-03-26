@@ -7,7 +7,7 @@ async function main() {
   const { browser } = await gologin.launch();
   const page = await browser.newPage();
   await page.goto('https://iphey.com/', { waitUntil: 'networkidle2' });
-  const status = await page.$eval('.trustworthy-status:not(.hide)', (elt) =>
+  const status = await page.$eval('.trustworthy:not(.hide)', (elt) =>
     elt?.innerText?.trim(),
   );
 
